@@ -1,0 +1,29 @@
+Pmod ADC, 4 channels
+
+Copyright 2026 Nils Achermann.
+Created with OpenTrace, prompted by Nils Achermann.
+
+SPDX-License-Identifier: CERN-OHL-S-2.0
+
+This source describes Open Hardware and is licensed under the CERN-OHL-S v2.
+
+You may redistribute and modify this source and make products using it under
+the terms of the CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+
+This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+Please see the CERN-OHL-S v2 for applicable conditions.
+
+Source Location: https://github.com/nacherman/pmod-adc-4ch
+
+As per CERN-OHL-S v2 section 4, should you produce hardware based on this
+source, you must visibly display the Source Location on the product, or on its
+packaging or documentation.
+
+Keep this notice, including the names Nils Achermann and OpenTrace, in every
+modified version, and add your own notice that says what you changed and when.
+
+Third-party material is not covered by this licence and stays under its own
+terms. This includes 3D models of purchased components (in the kicad/lib/3d
+folders and inside the assembly models) and any symbols or footprints that
+come from component libraries.

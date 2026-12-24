@@ -367,4 +367,17 @@ Assemble:
 
 The KiCad 10 project is `hardware/original/kicad/pmod_adc4.kicad_pro`. It has its own symbol, footprint and 3D model libraries.
 
+## License
+
+Copyright 2026 Nils Achermann. Created with OpenTrace, prompted by Nils Achermann.
+
+This project is licensed under the [CERN Open Hardware Licence Version 2, Strongly Reciprocal](LICENSE) (CERN-OHL-S-2.0). In short:
+
+- You may use, change, build and sell it.
+- Keep the [NOTICE](NOTICE) with the names Nils Achermann and OpenTrace and the link to this project in your version, and state what you changed and when.
+- If you pass on a changed version, or products made from it, its design files must be available under the same licence.
+- Products must show the link `https://github.com/nacherman/pmod-adc-4ch` on the product, its packaging or its documentation.
+
+The licence text and the NOTICE are what counts. Third-party material, such as the 3D models of purchased components, stays under its own terms.
+
 <p align="center"><b>Designed and made by Nils Achermann</b><br><i>Developed with passion, fuelled by Mate.</i></p>
