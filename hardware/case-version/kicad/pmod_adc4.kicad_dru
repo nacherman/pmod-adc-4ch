@@ -1,0 +1,3 @@
+(version 1)
+# The contacts of the edge-mount SMA connectors run to the board edge by design (connector drawing)
+(rule sma_edge_pads (condition "(A.Reference == 'J101' || A.Reference == 'J201' || A.Reference == 'J301' || A.Reference == 'J401') && A.Type == 'Pad'") (constraint edge_clearance (min -1mm)))

@@ -1,0 +1,35 @@
+Pmod ADC, 4 channels, rev A - order and assembly notes (JLCPCB)
+BOARD     43.2 x 46.95 mm, 4 layers, 1.6 mm FR4, 1 oz outer / 0.5 oz inner copper, ENIG (flat pads for the 0.4 mm pitch parts).
+          Vias 0.2 mm hole / 0.45 mm pad, tracks and gaps 0.15 mm or more. No impedance control needed.
+STACKUP   F.Cu / GND / PWR / B.Cu. Standard stack-up JLC04161H-7628. It is only assumed in the crosstalk and heat simulation;
+          nothing depends on its exact thickness.
+VIAS      Tented on both sides. No filled or plugged vias.
+FILES     pmod_adc_gerber.zip (11 Gerber layers, 2 drill files), pmod_adc_BOM.csv, pmod_adc_CPL.csv.
+          All of them use one origin: the bottom left corner of the board, x to the right, y up, no negative coordinates.
+ASSEMBLY  One-sided assembly, all parts are placed on the top side. Two things need solder on the BOTTOM side, see SMA and PLUG.
+          Standard PCBA is required: JLCPCB lists the SMA connector C496550 as "standard only".
+          The board is small for Standard PCBA, so JLCPCB may add rails. Rails only at the left and right edge: the SMA connectors
+          stand over the front edge, the Pmod plug over the rear edge.
+SMA       Edge connector, its legs grip the board on both sides. Slot 1.7 mm, board 1.6 mm +-10 %: a board at the thick end
+          (1.76 mm) does not fit. Ask for 1.6 mm or a little less, or fit the four connectors by hand.
+          Soldering: the centre pin and the two top legs of each connector are soldered with the other parts on the top side.
+          The two BOTTOM legs of each connector stay unsoldered in one-sided assembly. Solder them BY HAND afterwards, before a
+          cable is screwed on: 8 joints per board, pads 4.8 x 1.2 mm on the bottom at the front edge, all GND.
+          Alternative: order two-sided assembly. The paste layer for it (B_Paste, these 8 pads only) is in the Gerber ZIP.
+          Not confirmed with JLCPCB: that they solder both sides of this connector in two-sided assembly.
+          The SMA pads reach the front edge on purpose. It does no harm if JLCPCB trims them a little.
+PLUG      Pmod plug J701: 12 through-hole pins, put in from the top, soldered on the bottom side. It has no solder paste.
+          It is in the BOM and the CPL, so JLCPCB solders it by hand for an extra fee (JLCPCB assembly FAQ, read 2026-12-22:
+          $3.5 plus $0.0173 per joint). To save the fee, untick J701 in the order and solder the 12 pins yourself.
+PREVIEW   Check before paying: SMA J101-J401 (thread to the outside), Pmod plug J701 (pins to the outside, pin 1 = square pad),
+          pin 1 of U501, U502, U505, U601, U602, U701, U702, Y601, stripe of D501, D502, D503, LED D504.
+          There are no polarised capacitors on the board.
+STOCK     Low on 2026-12-22: ADS127L14IRSHR (C46377303) 35 pieces, $29.35. Reserve it first. All other parts were in stock.
+COST      Parts $48.2 per board at 5 boards, $47.0 at 10 (prices of 2026-12-21). No quote for boards and assembly was requested.
+BRIDGES   Delivered state: DC and 2V closed by copper, 10V open. Nothing to solder.
+FIRST BOARD
+          1. Before power: resistance 3V3 to GND, 1V8 to GND, +2V5 to GND, -2V5 to GND: no short.
+          2. 3.3 V from a bench supply with 200 mA limit: 72 mA typical once configured, never above 175 mA. FAULT LED dark.
+          3. Test points: 1V8 = 1.8 V, +2V5 = 2.48 V, -2V5 = -2.50 V (+-2.5 %).
+          4. Read the device ID by SPI, then all inputs open: noise about 8.7 uV rms at the converter, 4.4 uV at the SMA.
+          5. 1 V DC and 1 V, 1 kHz on each channel: check gain (full scale 2.048 V) and channel order.

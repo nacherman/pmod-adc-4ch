@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+<rect width="1100" height="470" fill="#ffffff"/>
+<text x="550.0" y="24.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#111">Pmod ADC: block diagram</text>
+<rect x="10.0" y="46.0" width="660.0" height="150.0" rx="6" fill="none" stroke="#888" stroke-width="1.2" stroke-dasharray="6 4"/>
+<text x="20.0" y="64.0" font-size="12" text-anchor="start" font-weight="normal" fill="#555">analog input, 4 equal channels</text>
+<rect x="22.0" y="80.0" width="66.0" height="90.0" rx="6" fill="#e8f0fb" stroke="#555" stroke-width="1.2"/>
+<text x="55.0" y="121.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">SMA</text>
+<text x="55.0" y="137.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">CH1-CH4</text>
+<rect x="106.0" y="80.0" width="96.0" height="90.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="154.0" y="113.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">DC / AC</text>
+<text x="154.0" y="129.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">solder bridge,</text>
+<text x="154.0" y="145.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">2.2 uF film</text>
+<path d="M88.0 125.0 L106.0 125.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="220.0" y="80.0" width="80.0" height="90.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="260.0" y="113.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Clamp</text>
+<text x="260.0" y="129.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">12 V</text>
+<text x="260.0" y="145.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">protection</text>
+<path d="M202.0 125.0 L220.0 125.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="318.0" y="80.0" width="120.0" height="90.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="378.0" y="105.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Range select</text>
+<text x="378.0" y="121.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">±2 V or ±10 V</text>
+<text x="378.0" y="137.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">resistor divider,</text>
+<text x="378.0" y="153.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">RC filter</text>
+<path d="M300.0 125.0 L318.0 125.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="456.0" y="80.0" width="200.0" height="90.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="556.0" y="105.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Buffer + inverter</text>
+<text x="556.0" y="121.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">2 x OPA320</text>
+<text x="556.0" y="137.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">single-ended to differential,</text>
+<text x="556.0" y="153.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">RC filter</text>
+<path d="M438.0 125.0 L456.0 125.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="696.0" y="62.0" width="150.0" height="130.0" rx="6" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="771.0" y="99.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">ADS127L14</text>
+<text x="771.0" y="115.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">24 bit delta-sigma</text>
+<text x="771.0" y="131.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">4 channels sampled</text>
+<text x="771.0" y="147.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">at the same time</text>
+<text x="771.0" y="163.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">96 or 192 kSPS</text>
+<path d="M656.0 125.0 L696.0 125.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="886.0" y="62.0" width="86.0" height="130.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="929.0" y="115.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Level</text>
+<text x="929.0" y="131.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">translators</text>
+<text x="929.0" y="147.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">1.8 V / 3.3 V</text>
+<rect x="1012.0" y="62.0" width="76.0" height="130.0" rx="6" fill="#e8f0fb" stroke="#555" stroke-width="1.2"/>
+<text x="1050.0" y="115.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Pmod</text>
+<text x="1050.0" y="131.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">2 x 6</text>
+<text x="1050.0" y="147.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">plug</text>
+<path d="M846.0 92.0 L886.0 92.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M972.0 92.0 L1012.0 92.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M846.0 122.0 L886.0 122.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M972.0 122.0 L1012.0 122.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M846.0 154.0 L886.0 154.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M972.0 154.0 L1012.0 154.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)" marker-start="url(#a)"/>
+<text x="942.0" y="216.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">data port: DCLK, FSYNC, DOUT0, DOUT1 to the host</text>
+<text x="942.0" y="232.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">SPI registers: CS, SDI, SCLK in, SDO out</text>
+<rect x="560.0" y="240.0" width="130.0" height="58.0" rx="6" fill="#e9f6ec" stroke="#555" stroke-width="1.2"/>
+<text x="625.0" y="265.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Reference</text>
+<text x="625.0" y="281.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">4.096 V</text>
+<rect x="716.0" y="240.0" width="130.0" height="58.0" rx="6" fill="#e9f6ec" stroke="#555" stroke-width="1.2"/>
+<text x="781.0" y="265.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Oscillator</text>
+<text x="781.0" y="281.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">24.576 MHz</text>
+<path d="M625.0 240.0 L625.0 218.0 L726.0 218.0 L726.0 192.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M781.0 240.0 L781.0 192.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="20.0" y="338.0" font-size="12" text-anchor="start" font-weight="normal" fill="#555">supply</text>
+<rect x="22.0" y="350.0" width="130.0" height="74.0" rx="6" fill="#e8f0fb" stroke="#555" stroke-width="1.2"/>
+<text x="87.0" y="383.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Pmod 3.3 V</text>
+<text x="87.0" y="399.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">from the host</text>
+<rect x="190.0" y="350.0" width="170.0" height="74.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="275.0" y="375.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">Current limiter</text>
+<text x="275.0" y="391.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">TPS2553</text>
+<text x="275.0" y="407.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">red FAULT LED</text>
+<rect x="410.0" y="350.0" width="190.0" height="74.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="505.0" y="375.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">LM27762</text>
+<text x="505.0" y="391.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">+2.5 V and -2.5 V</text>
+<text x="505.0" y="407.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">amplifiers, converter</text>
+<rect x="640.0" y="350.0" width="190.0" height="74.0" rx="6" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="735.0" y="375.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#111">LP5907</text>
+<text x="735.0" y="391.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">1.8 V</text>
+<text x="735.0" y="407.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#333">converter logic</text>
+<path d="M152.0 387.0 L190.0 387.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M360.0 387.0 L410.0 387.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M385.0 387.0 L385.0 444.0 L735.0 444.0 L735.0 424.0" fill="none" stroke="#333" stroke-width="1.4" marker-end="url(#a)"/>
+</svg>

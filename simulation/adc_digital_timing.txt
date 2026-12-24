@@ -1,0 +1,4 @@
+Calculated, ns. Host skew 2 ns assumed, translator delays from the data sheets, host series resistance 200 ohm, 15 pF.
+== TIMING (200 ohm in host, 15 pF; tr adds 0.69RC)
+ADC read 96 k on one lane, 192 k on two lanes, DCLK 12.288 MHz (README settings): half period 40.7, setup at host rising edge 27.6 (realistic), 24.3 (guaranteed max-min translator), hold 29.3
+ADC read DCLK 24.576 MHz (reset value of register 0Ch, not used): half period 20.3, setup at host rising edge 9.3 (realistic), 6.0 (guaranteed max-min translator), hold 11.0

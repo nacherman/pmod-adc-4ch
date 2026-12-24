@@ -1,0 +1,63 @@
+Registers and strap pins, checked against the data sheet. Pmod ADC.
+Method: every value was computed bit by bit from the register tables of the data sheet; the pin nets come from the netlist of this schematic.
+Nothing was tested on hardware.
+Data sheet: ADS127L14/ADS127L18, SBASAM0B (Texas Instruments).
+Other sources: the SN74AVC4T774 and REF50xx data sheets.
+
+REGISTERS, in the order of the README
+register             reset  96 kSPS  192 kSPS  bits
+07h CONTROL          0x00   0x58     0x58      RESET = 010110, START = STOP = 0 in the same write
+0Dh CLK_CFG          0x00   0x09     0x08      CLK_SEL = 1 external clock; CLK_DIV = 001 (/2) or 000 (/1)
+09h GEN_CFG2         0x04   0x02     0x04      SPEED_MODE = 01 mid speed or 10 high speed; START_MODE = 00
+08h GEN_CFG1         0x00   0x03     0x03      REFP_BUF = 1 buffer on; REF_RNG = 1 high range (4.096 V)
+0Bh DP_CFG1          0x20   0x50     0x60      DP_STAT_EN = 1; DP_TDM = 01 one lane or 10 two lanes; CRC off
+0Ch DP_CFG2          0x00   0x20     0x20      DCLK_DIV = 01 (/2): DCLK = 24.576 / 2 = 12.288 MHz
+11h 19h 21h 29h      0x00   0x03     0x03      CHn_BUFN = CHn_BUFP = 1 input buffers on; 1x range
+12h 1Ah 22h 2Ah      0x00   0x01     0x01      CHn_FLTR = 00001 wideband filter, OSR 64; channel powered
+07h CONTROL          -      0x02     0x02      START = 1, always the last write                                 (writes to 08h-50h restart the channels)
+10h GPIO_EN          0x00   not written        must stay 0: GPIO0, 1, 4, 5 are tied to GND on the board
+
+Why the reset values are not enough
+- 08h = 0x00 selects the low reference range, at most 2.75 V. The board has 4.096 V.
+- 08h = 0x00 also leaves the reference buffer off. The input current of REFP (130 uA/V per channel at mid speed) through R602 = 47 ohm
+  gives -2.4 % gain error at 96 kSPS and -3.6 % at 192 kSPS. With the buffer on it is 12 uA x 47 ohm = 0.6 mV = 0.014 %, removed by calibration.
+- 0Bh = 0x20 sends 24-bit slots without the status byte. 0Ch = 0x00 gives DCLK = 24.576 MHz.
+
+Clock and data rate: 24.576 MHz / 2 / (2 x 64) = 96 kSPS; 24.576 MHz / 1 / (2 x 64) = 192 kSPS.
+Data port: 4 x 32 bit x 96 kSPS = 12.288 Mbit/s on one lane; 4 x 32 x 192 kSPS = 24.576 Mbit/s on two lanes. Both fill DCLK = 12.288 MHz exactly.
+Therefore the CRC byte (40 bit per channel) must stay off.
+SPI: mode 1, SCLK period at least 75 ns = 13.3 MHz.
+
+STRAP PINS (U601 = ADC, U701 and U702 = level translators)
+pin                         on the board              data sheet                                                         result
+MODE (54)                   +1V8                      1 = SPI program mode                                               right
+START (53)                  GND                       keep low when starts come through SPI                              right
+RESET (52)                  10k to +1V8               the chip resets itself at power-on; second reset by SPI            right
+DIN0, DIN1, DOUT2, DOUT3    GND                       unused inputs in the one- and two-lane modes, tie to ground        right; never program four lanes
+CLKIN                       24.576 MHz, 33 ohm        external clock at CLKIN                                            right
+VCM (46)                    open                      output, off after reset                                            right
+AVDD2 (25)                  GND                       bipolar supply: 0 V to 2.5 V                                       right
+SDO (2) to U701 pin 3       100k to GND (R709)        SDO is high-impedance while CS is high; inputs of the translator   right
+                                                      must not float
+U701 DIR1, DIR2, DIR4 / DIR3  GND / +1V8              SCLK, SDI, CS from host to board; SDO from board to host           right
+U701, U702 OE               GND                       outputs always on                                                  right, see open points
+Supplies: any order allowed.
+
+R709: 1.8 V / 100 kohm = 18 uA while SDO is high. Leakage: translator port at most 5 uA (IOZ, given for 3.6 V
+and 85 C; 0.5 uA typical), converter pin at most 1 uA. Worst idle level 6 uA x 100 kohm = 0.6 V, typical below 0.1 V.
+The highest low level of a 1.8 V input is 0.63 V (0.35 x VCCA). The input is therefore a valid low also in the worst case.
+
+SUPPLY CURRENT OF THE REFERENCE BUFFERS (08h bit 1)
+The chip has one reference buffer per channel; the data sheet gives the current per buffer: 0.9 / 1.0 mA (typ / max) at mid speed and
+1.5 / 1.65 mA at high speed. Four buffers are on. Cross-check of the sum of AVDD1 with figures 5-67 and 5-68 (typical):
+high speed 22.3 mA calculated, about 22.5 mA in the figure; mid speed 12.2 mA calculated, about 13.1 mA in the figure.
+Total from 3.3 V: 72 mA typical, 87 mA maximum at 96 kSPS; 100 mA typical, 120 mA maximum at 192 kSPS, all without signal.
+Signal current: 2.048 V / 2 kohm = 1.02 mA per channel from +2V5 to -2V5, so 2 x 1.02 mA x 4 = 8.2 mA at DC full scale: 95 and 128 mA maximum.
+
+OPEN POINTS (not verified)
+- Accuracy 100 ms after power-on: the 1 uF at the NR pin of the reference makes it start more slowly; no settling time is given.
+  SPI access after 100 ms is in order.
+- Discharge of the 57 uF at REFP into AVDD1 at power-off: rough estimate 10 mA for a few ms, close to the 10 mA limit of the pin. Not simulated.
+- The oscillator on the board is an OT2EL4C4JI-111OLP-24.576M. The data sheet used here is for the YSO110TR of the same kind.
+- The outputs of the translators can be undefined for a short time at power-on, because OE is tied to GND. Set pins 7-10 as inputs in the FPGA.
+- With the clock divided by 2, two boards do not sample at exactly the same time.

@@ -1,0 +1,9 @@
+Circuit simulation of one input channel (OPA320 model from the maker).
+SELFTEST RC noise: 4.071 nV/rtHz (4.07), integrated 2.036 uV (kT/C 2.035)
+DC gain 1k 6.0115 dB; droop 20k -0.023, 40k -0.092 dB; at 6.144M -55.7, 12.288M -78.9 dB; 1 Hz 0.00, 10 Hz 0.000 dB; peak 0.00 dB
+DC noise 1k 28.1, 10k 23.9 nV/rtHz; 20Hz-42.8k 4.97 uV; folded at fMOD 0.51 uV
+step -2..+2 V: final 3.99583 V, 0.1% 4.20 us, 10 ppm 6.89 us, overshoot 0.00 %
+loop buffer: crossover 10.3 MHz, PM 50 deg
+loop inverter: crossover 6.9 MHz, PM 80 deg
+A   +- 2 V: gain +6.011 dB, 20k -0.023, 40k -0.092, 6.144M -55.7, 12.288M -78.9 dB, front-end noise 4.87 uV; with ADC 7.21 uV 8.72 uV
+A   +-10 V: gain -8.048 dB, 20k -0.121, 40k -0.376, 6.144M -41.9, 12.288M -64.9 dB, front-end noise 5.54 uV; with ADC 7.21 uV 9.11 uV

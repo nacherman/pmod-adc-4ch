@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="640" viewBox="0 0 1100 640" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#333"/></marker></defs>
+<rect width="1100" height="640" fill="#ffffff"/>
+<text x="550.0" y="24.0" font-size="16" text-anchor="middle" font-weight="bold" fill="#111">Pmod ADC data port timing (not to scale in time between the panels)</text>
+<text x="20.0" y="58.0" font-size="13" text-anchor="start" font-weight="bold" fill="#111">96 kSPS, one data lane: one FSYNC period = 128 DCLK</text>
+<text x="100.0" y="90.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">FSYNC</text>
+<path d="M90.0 96.0 L110.0 96.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<path d="M110.0 96.0 L110.0 70.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M110.0 70.0 L590.0 70.0 L590.0 96.0 L1070.0 96.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<text x="100.0" y="126.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">DOUT0</text>
+<rect x="110.0" y="108.0" width="240.0" height="26.0" rx="0" fill="#e8f0fb" stroke="#555" stroke-width="1.2"/>
+<text x="230.0" y="125.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH1: 8 status + 24 data</text>
+<rect x="350.0" y="108.0" width="240.0" height="26.0" rx="0" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="470.0" y="125.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH2</text>
+<rect x="590.0" y="108.0" width="240.0" height="26.0" rx="0" fill="#e8f0fb" stroke="#555" stroke-width="1.2"/>
+<text x="710.0" y="125.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH3</text>
+<rect x="830.0" y="108.0" width="240.0" height="26.0" rx="0" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="950.0" y="125.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH4</text>
+<text x="20.0" y="176.0" font-size="13" text-anchor="start" font-weight="bold" fill="#111">192 kSPS, two data lanes: one FSYNC period = 64 DCLK</text>
+<text x="100.0" y="208.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">FSYNC</text>
+<path d="M90.0 214.0 L110.0 214.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<path d="M110.0 214.0 L110.0 188.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M110.0 188.0 L590.0 188.0 L590.0 214.0 L1070.0 214.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<text x="100.0" y="244.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">DOUT0</text>
+<rect x="110.0" y="226.0" width="480.0" height="26.0" rx="0" fill="#e8f0fb" stroke="#555" stroke-width="1.2"/>
+<text x="350.0" y="243.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH1: 8 status + 24 data</text>
+<rect x="590.0" y="226.0" width="480.0" height="26.0" rx="0" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="830.0" y="243.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH2</text>
+<text x="100.0" y="280.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">DOUT1</text>
+<rect x="110.0" y="262.0" width="480.0" height="26.0" rx="0" fill="#e8f0fb" stroke="#555" stroke-width="1.2"/>
+<text x="350.0" y="279.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH3</text>
+<rect x="590.0" y="262.0" width="480.0" height="26.0" rx="0" fill="#f2f2f2" stroke="#555" stroke-width="1.2"/>
+<text x="830.0" y="279.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">CH4</text>
+<text x="20.0" y="340.0" font-size="13" text-anchor="start" font-weight="bold" fill="#111">Start of a frame (zoom). DCLK = 12.288 MHz in both modes.</text>
+<text x="100.0" y="382.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">FSYNC</text>
+<path d="M110.0 388.0 L180.0 388.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<path d="M180.0 388.0 L180.0 362.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M180.0 362.0 L1038.0 362.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<text x="100.0" y="432.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">DCLK</text>
+<path d="M110.0 412.0 L180.0 412.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<path d="M180.0 412.0 L180.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M180.0 438.0 L219.0 438.0 L219.0 412.0 L258.0 412.0 L258.0 438.0 L297.0 438.0 L297.0 412.0 L336.0 412.0 L336.0 438.0 L375.0 438.0 L375.0 412.0 L414.0 412.0 L414.0 438.0 L453.0 438.0 L453.0 412.0 L492.0 412.0 L492.0 438.0 L531.0 438.0 L531.0 412.0 L570.0 412.0 L570.0 438.0 L609.0 438.0 L609.0 412.0 L648.0 412.0 L648.0 438.0 L687.0 438.0 L687.0 412.0 L726.0 412.0 L726.0 438.0 L765.0 438.0 L765.0 412.0 L804.0 412.0 L804.0 438.0 L843.0 438.0 L843.0 412.0 L882.0 412.0 L882.0 438.0 L921.0 438.0 L921.0 412.0 L960.0 412.0 L960.0 438.0 L999.0 438.0 L999.0 412.0 L1038.0 412.0" fill="none" stroke="#0b4f9c" stroke-width="1.5"/>
+<path d="M258.0 412.0 L258.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M336.0 412.0 L336.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M414.0 412.0 L414.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M492.0 412.0 L492.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M570.0 412.0 L570.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M648.0 412.0 L648.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M726.0 412.0 L726.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M804.0 412.0 L804.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M882.0 412.0 L882.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<path d="M960.0 412.0 L960.0 438.0" fill="none" stroke="#0b4f9c" stroke-width="1.4"/>
+<text x="100.0" y="482.0" font-size="12" text-anchor="end" font-weight="normal" fill="#111">DOUT0</text>
+<rect x="180.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="219.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S7</text>
+<rect x="258.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="297.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S6</text>
+<rect x="336.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="375.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S5</text>
+<rect x="414.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="453.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S4</text>
+<rect x="492.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="531.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S3</text>
+<rect x="570.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="609.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S2</text>
+<rect x="648.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="687.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S1</text>
+<rect x="726.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#fdf0e1" stroke="#555" stroke-width="1.2"/>
+<text x="765.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">S0</text>
+<rect x="804.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#e9f6ec" stroke="#555" stroke-width="1.2"/>
+<text x="843.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">D23</text>
+<rect x="882.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#e9f6ec" stroke="#555" stroke-width="1.2"/>
+<text x="921.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">D22</text>
+<rect x="960.0" y="464.0" width="78.0" height="26.0" rx="0" fill="#e9f6ec" stroke="#555" stroke-width="1.2"/>
+<text x="999.0" y="481.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#111">D21</text>
+<path d="M219.0 522.0 L219.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M297.0 522.0 L297.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M375.0 522.0 L375.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M453.0 522.0 L453.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M531.0 522.0 L531.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M609.0 522.0 L609.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M687.0 522.0 L687.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M765.0 522.0 L765.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M843.0 522.0 L843.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M921.0 522.0 L921.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<path d="M999.0 522.0 L999.0 496.0" fill="none" stroke="#b00020" stroke-width="1.1" marker-end="url(#a)"/>
+<text x="180.0" y="544.0" font-size="12" text-anchor="start" font-weight="normal" fill="#111">The host reads DOUT on each rising DCLK edge (red arrows). The board changes data on the falling edge.</text>
+<text x="180.0" y="566.0" font-size="12" text-anchor="start" font-weight="normal" fill="#111">Each channel: 32 bits = status byte S7..S0, then data D23..D0, MSB first.</text>
+<text x="180.0" y="588.0" font-size="12" text-anchor="start" font-weight="normal" fill="#111">FSYNC rises together with a falling DCLK edge and is high for half of the sample period.</text>
+</svg>

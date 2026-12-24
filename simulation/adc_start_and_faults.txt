@@ -1,0 +1,25 @@
+Circuit simulation of the supply and the input protection (own models from data sheet values).
+"D501 kept" is the built version.
+== ADC start with TPS2553 180k (129/150/174 mA)
+limit 129 mA: peak 129 mA, +2V5 min -0.310, -2V5 max +0.000 V, VIN after 65 ms, end 2.48/-2.50 V
+limit 150 mA: peak 150 mA, +2V5 min -0.299, -2V5 max +0.000 V, VIN after 54 ms, end 2.48/-2.50 V
+limit 174 mA: peak 175 mA, +2V5 min -0.340, -2V5 max +0.000 V, VIN after 54 ms, end 2.48/-2.50 V
+high-speed load, minimum limit, 3.0 V: peak 129 mA, +2V5 min -0.310, -2V5 max +0.000 V, VIN after 82 ms, end 2.48/-2.49 V
+   steady current 120 mA
+== signal on the ADC input while the board has no power (D501 removed / kept)
++-2 V range, 2 V on 4 inputs (normal signal), D501 removed: +2V5 +0.77, -2V5 +0.73 V (highest +0.73, limit +0.3; +2V5 lowest -0.00)
++-2 V range, 2 V on 4 inputs (normal signal), D501 kept: +2V5 +0.50, -2V5 +0.19 V (highest +0.19, limit +0.3; +2V5 lowest -0.00)
++-2 V range, -2 V on 4 inputs, D501 removed: +2V5 -0.17, -2V5 -0.33 V (highest -0.00, limit +0.3; +2V5 lowest -0.17)
++-2 V range, -2 V on 4 inputs, D501 kept: +2V5 -0.17, -2V5 -0.33 V (highest +0.00, limit +0.3; +2V5 lowest -0.17)
++-2 V range, 12 V on 1 input, D501 removed: +2V5 +1.34, -2V5 +1.27 V (highest +1.27, limit +0.3; +2V5 lowest -0.00)
++-2 V range, 12 V on 1 input, D501 kept: +2V5 +0.88, -2V5 +0.21 V (highest +0.22, limit +0.3; +2V5 lowest +0.00)
++-2 V range, 12 V on 4 inputs, D501 removed: +2V5 +2.92, -2V5 +2.47 V (highest +3.02, limit +0.3; +2V5 lowest -0.00)
++-2 V range, 12 V on 4 inputs, D501 kept: +2V5 +2.00, -2V5 +0.24 V (highest +0.24, limit +0.3; +2V5 lowest -0.00)
++-2 V range, -12 V on 4 inputs, D501 removed: +2V5 -0.24, -2V5 -2.18 V (highest -0.00, limit +0.3; +2V5 lowest -0.25)
++-2 V range, -12 V on 4 inputs, D501 kept: +2V5 -0.24, -2V5 -2.18 V (highest +0.00, limit +0.3; +2V5 lowest -0.25)
++-10 V range, 10 V on 4 inputs, D501 removed: +2V5 +0.80, -2V5 +0.76 V (highest +0.76, limit +0.3; +2V5 lowest -0.00)
++-10 V range, 10 V on 4 inputs, D501 kept: +2V5 +0.45, -2V5 +0.19 V (highest +0.19, limit +0.3; +2V5 lowest -0.00)
+== op-amp input current with sustained overvoltage
+12 V: powered 6.4 mA, unpowered 8.0 mA (limit 10 mA)
+14.6 V: powered 8.1 mA, unpowered 9.8 mA (limit 10 mA)
+16.8 V: powered 9.7 mA, unpowered 11.3 mA (limit 10 mA)

@@ -1,0 +1,19 @@
+Simulated on the final board.
+== ADC, final board: capacitance to ground, pF; inductance of the converter lines, nH
+CH1: J 2.40, A 2.18, C 1.40, K 0.61, F 0.57, O1 1.56, M 0.80, O2 1.15, P 0.72, N 0.86, LP 2.05, LN 2.77
+CH2: J 2.40, A 2.19, C 1.40, K 0.60, F 0.55, O1 1.06, M 0.79, O2 1.38, P 0.61, N 0.64, LP 1.48, LN 1.68
+CH3: J 2.40, A 2.19, C 1.40, K 0.61, F 0.57, O1 0.99, M 0.80, O2 1.55, P 0.81, N 0.72, LP 2.59, LN 2.08
+CH4: J 2.40, A 2.19, C 1.41, K 0.61, F 0.57, O1 1.39, M 0.79, O2 2.03, P 1.05, N 0.97, LP 3.96, LN 3.50
+no parasitics, 2 V range: gain 1 kHz +6.0115 dB, 20 kHz -0.023, 40 kHz -0.092 dB, peak +0.00 dB, 6.144 MHz -55.6 dB
+CH1 with the layout: gain 1 kHz +6.0115 dB, 20 kHz -0.023, 40 kHz -0.092 dB, peak +0.00 dB, 6.144 MHz -55.8 dB
+CH2 with the layout: gain 1 kHz +6.0115 dB, 20 kHz -0.023, 40 kHz -0.092 dB, peak +0.00 dB, 6.144 MHz -55.8 dB
+CH3 with the layout: gain 1 kHz +6.0115 dB, 20 kHz -0.023, 40 kHz -0.092 dB, peak +0.00 dB, 6.144 MHz -55.8 dB
+CH4 with the layout: gain 1 kHz +6.0115 dB, 20 kHz -0.023, 40 kHz -0.092 dB, peak +0.00 dB, 6.144 MHz -55.8 dB
+three times the largest layout values: gain 1 kHz +6.0115 dB, 20 kHz -0.023, 40 kHz -0.093 dB, peak +0.00 dB, 6.144 MHz -56.2 dB
+CH4, 10 V range: gain 1 kHz -8.0478 dB, 20 kHz -0.124, 40 kHz -0.385 dB, peak +0.00 dB, 6.144 MHz -42.1 dB
+10 V range: full scale 10.33 V
+Monte Carlo ADC, 2 V range, 100 channels: gain +-0.093 %, 20 kHz -0.024..-0.022 dB, 40 kHz -0.096..-0.089 dB
+Monte Carlo ADC, 10 V range, 100 channels: gain +-0.198 %, 20 kHz -0.141..-0.109 dB, 40 kHz -0.435..-0.339 dB
+crosstalk ADC CH1-CH2 through the board, upper estimate: 1 kHz -133 dB, 20 kHz -107 dB; largest pair O2-F 3.8 fF
+crosstalk ADC CH2-CH3 through the board, upper estimate: 1 kHz -135 dB, 20 kHz -109 dB; largest pair O2-F 2.5 fF
+crosstalk ADC CH3-CH4 through the board, upper estimate: 1 kHz -135 dB, 20 kHz -109 dB; largest pair O2-F 2.5 fF

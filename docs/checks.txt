@@ -1,0 +1,10 @@
+Design rule checks, KiCad 10.0.4
+Run on the original board (a copy of hardware/original/kicad/) with "kicad-cli sch erc --severity-all" and "kicad-cli pcb drc --schematic-parity --severity-all".
+
+Schematic (ERC): 0 errors, 0 warnings
+Board (DRC): 0 violations, 0 unconnected pads, 0 footprint errors
+Schematic and board match (parity): 0 issues
+
+Checks switched off in the project settings:
+  ERC: global label only appears once; four connection points are joined; SPICE model issue; footprint does not match footprint filters
+  DRC: footprint has no courtyard; tuning profile track geometries; footprint does not match footprint filters; footprint component type does not match pads
